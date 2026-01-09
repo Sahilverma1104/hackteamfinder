@@ -1,0 +1,104 @@
+[debug] [2026-01-08T23:53:45.306Z] ----------------------------------------------------------------------
+[debug] [2026-01-08T23:53:45.309Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-08T23:53:45.309Z] CLI Version:   15.2.1
+[debug] [2026-01-08T23:53:45.309Z] Platform:      win32
+[debug] [2026-01-08T23:53:45.310Z] Node Version:  v22.16.0
+[debug] [2026-01-08T23:53:45.310Z] Time:          Fri Jan 09 2026 05:23:45 GMT+0530 (India Standard Time)
+[debug] [2026-01-08T23:53:45.310Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Sahil Verma\Desktop\HackTeamFinder-deploy
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-08T23:53:55.048Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-08T23:53:55.048Z] > authorizing via signed-in user (sahilboss54321@gmail.com)
+[debug] [2026-01-08T23:53:55.050Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:53:55.050Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:53:55.050Z] > refreshing access token with scopes: []
+[debug] [2026-01-08T23:53:55.052Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-08T23:53:55.052Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:53:55.367Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-08T23:53:55.367Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:53:55.368Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-01-08T23:53:55.707Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 401
+[debug] [2026-01-08T23:53:55.708Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-01-08T23:53:55.708Z] Got a 401 Unauthenticated error for a call that required authentication. Refreshing tokens.
+[debug] [2026-01-08T23:53:55.708Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:53:55.708Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:53:55.708Z] > refreshing access token with scopes: []
+[debug] [2026-01-08T23:53:55.709Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-08T23:53:55.709Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:53:55.989Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-08T23:53:55.989Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:53:55.990Z] Request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100 had HTTP Error: 401, Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+[debug] [2026-01-08T23:53:56.181Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100 had HTTP Error: 401, Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+    at responseToError (C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:320:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
+[debug] [2026-01-08T23:55:09.170Z] ----------------------------------------------------------------------
+[debug] [2026-01-08T23:55:09.173Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-08T23:55:09.173Z] CLI Version:   15.2.1
+[debug] [2026-01-08T23:55:09.173Z] Platform:      win32
+[debug] [2026-01-08T23:55:09.173Z] Node Version:  v22.16.0
+[debug] [2026-01-08T23:55:09.173Z] Time:          Fri Jan 09 2026 05:25:09 GMT+0530 (India Standard Time)
+[debug] [2026-01-08T23:55:09.173Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Sahil Verma\Desktop\HackTeamFinder-deploy
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-08T23:55:20.940Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-08T23:55:20.940Z] > authorizing via signed-in user (sahilboss54321@gmail.com)
+[debug] [2026-01-08T23:55:20.942Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:55:20.942Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:55:20.942Z] > refreshing access token with scopes: []
+[debug] [2026-01-08T23:55:20.944Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-08T23:55:20.944Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:55:21.273Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-08T23:55:21.273Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:55:21.273Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-01-08T23:55:21.485Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 401
+[debug] [2026-01-08T23:55:21.485Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-01-08T23:55:21.485Z] Got a 401 Unauthenticated error for a call that required authentication. Refreshing tokens.
+[debug] [2026-01-08T23:55:21.485Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:55:21.485Z] Checked if tokens are valid: false, expires at: 1738652436744
+[debug] [2026-01-08T23:55:21.485Z] > refreshing access token with scopes: []
+[debug] [2026-01-08T23:55:21.486Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-08T23:55:21.486Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:55:21.644Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-08T23:55:21.644Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-08T23:55:21.645Z] Request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100 had HTTP Error: 401, Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+[debug] [2026-01-08T23:55:21.839Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100 had HTTP Error: 401, Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+    at responseToError (C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Sahil Verma\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:320:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.

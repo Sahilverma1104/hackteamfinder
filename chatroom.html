@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Room</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Firebase COMPAT -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+
+  <style>
+    body { margin:0; font-family:Segoe UI; display:flex; flex-direction:column; height:100vh; }
+    .header { background:#007bff; color:white; padding:12px; text-align:center; }
+    .chat { flex:1; padding:15px; overflow-y:auto; }
+    .msg { padding:8px 12px; border-radius:16px; margin:6px 0; max-width:60%; }
+    .me { background:#007bff; color:white; margin-left:auto; }
+    .other { background:#e2e2e2; }
+    .input { display:flex; padding:10px; }
+    input { flex:1; padding:10px; border-radius:20px; border:1px solid #ccc; }
+    button { margin-left:8px; padding:10px 16px; border-radius:20px; border:none; background:#007bff; color:white; }
+  </style>
+</head>
+
+<body>
+
+<div class="header">Chat</div>
+<div class="chat" id="chatBox"></div>
+
+<div class="input">
+  <input id="msgInput" placeholder="Type message..." />
+  <button id="sendBtn">Send</button>
+</div>
+
+<script>
+  const senderEmail = localStorage.getItem("userEmail");
+  const senderName = localStorage.getItem("userName");
+
+  if (!senderEmail || !senderName) {
+    alert("User not logged in");
+  }
+
+  const senderId = senderEmail.replace(/[@.]/g, "_");
+  const receiverEmail = new URLSearchParams(window.location.search).get("id");
+  const receiverId = receiverEmail.replace(/[@.]/g, "_");
+
+  const roomId = [senderId, receiverId].sort().join("_");
+  const ref = firebase.database().ref("chats/" + roomId);
+
+  const chatBox = document.getElementById("chatBox");
+  const input = document.getElementById("msgInput");
+
+  document.getElementById("sendBtn").addEventListener("click", () => {
+    const text = input.value.trim();
+    if (!text) return;
+
+    ref.push({
+      senderId,
+      senderName,
+      text,
+      time: Date.now()
+    });
+
+    input.value = "";
+  });
+
+  ref.on("child_added", snap => {
+    const m = snap.val();
+    const div = document.createElement("div");
+    div.className = "msg " + (m.senderId === senderId ? "me" : "other");
+    div.innerText = m.senderName + ": " + m.text;
+    chatBox.appendChild(div);
+    chatBox.scrollTop = chatBox.scrollHeight;
+  });
+</script>
+
+</body>
+</html>
